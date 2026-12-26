@@ -1,0 +1,462 @@
+:root {
+--green: #123D2B;
+--emerald: #176B45;
+--gold: #D6AE55;
+--light: #F7F8F5;
+--white: #FFFFFF;
+--text: #202923;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  }
+
+body {
+font-family: 'DM Sans', sans-serif;
+background: var(--light);
+color: var(--text);
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+/* NAVIGATION */
+
+.navbar {
+width: 100%;
+min-height: 85px;
+padding: 18px 8%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+background: var(--green);
+color: var(--white);
+}
+
+.logo {
+font-size: 23px;
+font-weight: 800;
+letter-spacing: 1px;
+}
+
+.logo span {
+color: var(--gold);
+}
+
+.logo small {
+display: block;
+font-size: 9px;
+letter-spacing: 2px;
+color: #B8CFC0;
+margin-top: 4px;
+}
+
+.navbar nav {
+display: flex;
+gap: 35px;
+}
+
+.navbar nav a {
+font-size: 13px;
+color: #E1EBE4;
+transition: 0.3s;
+}
+
+.navbar nav a:hover {
+color: var(--gold);
+}
+
+.nav-btn {
+background: var(--gold);
+color: var(--green);
+padding: 12px 22px;
+border-radius: 6px;
+font-size: 13px;
+font-weight: 700;
+}
+
+/* HERO SECTION */
+
+.hero {
+min-height: 580px;
+padding: 90px 8%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 50px;
+background:
+radial-gradient(circle at 85% 20%, #DDE9DF 0%, transparent 35%),
+var(--light);
+}
+
+.hero-content {
+max-width: 580px;
+}
+
+.tag,
+.section-heading span,
+.complaint-section > span {
+color: var(--emerald);
+font-size: 11px;
+font-weight: 800;
+letter-spacing: 3px;
+}
+
+.hero h1 {
+font-family: 'Playfair Display', serif;
+font-size: clamp(42px, 6vw, 68px);
+line-height: 1.12;
+color: var(--green);
+margin: 22px 0;
+}
+
+.hero h1 span {
+color: var(--emerald);
+}
+
+.hero-content > p {
+color: #68736C;
+font-size: 15px;
+line-height: 1.9;
+max-width: 480px;
+}
+
+.hero-buttons {
+display: flex;
+flex-wrap: wrap;
+gap: 15px;
+margin-top: 32px;
+}
+
+.primary-btn,
+.secondary-btn {
+padding: 15px 23px;
+border-radius: 6px;
+font-size: 13px;
+font-weight: 700;
+transition: 0.3s;
+}
+
+.primary-btn {
+background: var(--green);
+color: white;
+}
+
+.primary-btn:hover {
+background: var(--emerald);
+transform: translateY(-3px);
+}
+
+.secondary-btn {
+border: 1px solid #C5D0C8;
+color: var(--green);
+}
+
+.secondary-btn:hover {
+background: white;
+}
+
+.trust-note {
+margin-top: 28px;
+font-size: 11px;
+color: #829087;
+}
+
+/* HERO CARD */
+
+.hero-card {
+width: 350px;
+min-height: 330px;
+padding: 35px;
+border-radius: 14px;
+background: var(--green);
+color: white;
+box-shadow: 0 25px 55px rgba(18, 61, 43, 0.2);
+position: relative;
+overflow: hidden;
+}
+
+.hero-card::after {
+content: "";
+position: absolute;
+width: 220px;
+height: 220px;
+border: 1px solid rgba(214, 174, 85, 0.3);
+border-radius: 50%;
+right: -100px;
+top: 100px;
+}
+
+.card-top,
+.card-bottom {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+}
+
+.card-top {
+font-size: 10px;
+letter-spacing: 1px;
+color: #C7D7CC;
+}
+
+.status-dot {
+color: #9BE5B3;
+font-size: 9px;
+}
+
+.hero-card h2 {
+font-family: 'Playfair Display', serif;
+font-size: 39px;
+margin-top: 55px;
+line-height: 1.2;
+color: var(--gold);
+}
+
+.hero-card > p {
+font-size: 12px;
+line-height: 1.8;
+color: #D1DFD5;
+margin-top: 15px;
+}
+
+.card-divider {
+height: 1px;
+background: rgba(255,255,255,0.15);
+margin: 25px 0;
+}
+
+.card-bottom {
+font-size: 10px;
+color: #C7D7CC;
+}
+
+.card-bottom strong {
+color: var(--gold);
+}
+
+/* SERVICES */
+
+.services {
+padding: 90px 8%;
+background: white;
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 45px;
+}
+
+.section-heading h2 {
+font-family: 'Playfair Display', serif;
+font-size: 37px;
+color: var(--green);
+margin: 15px 0;
+}
+
+.section-heading p {
+font-size: 14px;
+color: #7A857D;
+}
+
+.service-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.service-card {
+padding: 32px;
+border: 1px solid #E8EEE9;
+border-radius: 10px;
+transition: 0.3s;
+background: white;
+}
+
+.service-card:hover {
+transform: translateY(-6px);
+box-shadow: 0 15px 35px rgba(18,61,43,0.08);
+border-color: var(--gold);
+}
+
+.service-icon {
+width: 48px;
+height: 48px;
+display: grid;
+place-items: center;
+background: #EAF2EC;
+color: var(--emerald);
+font-size: 24px;
+border-radius: 10px;
+margin-bottom: 22px;
+}
+
+.service-card h3 {
+color: var(--green);
+font-size: 17px;
+margin-bottom: 12px;
+}
+
+.service-card p {
+color: #7A857D;
+font-size: 13px;
+line-height: 1.8;
+}
+
+/* COMPLAINT SECTION */
+
+.complaint-section {
+margin: 80px 8%;
+padding: 65px 25px;
+border-radius: 14px;
+background: var(--green);
+text-align: center;
+color: white;
+}
+
+.complaint-section > span {
+color: var(--gold);
+}
+
+.complaint-section h2 {
+font-family: 'Playfair Display', serif;
+font-size: 37px;
+margin: 18px 0;
+}
+
+.complaint-section p {
+color: #CFDED3;
+font-size: 14px;
+}
+
+.complaint-section button {
+margin-top: 25px;
+padding: 15px 28px;
+background: var(--gold);
+color: var(--green);
+border: none;
+border-radius: 6px;
+font-weight: 800;
+cursor: pointer;
+}
+
+/* TRACK SECTION */
+
+.track-section {
+padding: 55px 8%;
+text-align: center;
+}
+
+.track-section h2 {
+color: var(--green);
+font-family: 'Playfair Display', serif;
+font-size: 30px;
+}
+
+.track-section p {
+color: #7A857D;
+font-size: 13px;
+margin-top: 12px;
+}
+
+/* FOOTER */
+
+footer {
+padding: 45px 8%;
+background: #0B291D;
+text-align: center;
+color: white;
+}
+
+footer .logo {
+margin-bottom: 15px;
+}
+
+footer p {
+font-size: 12px;
+color: #B8CFC0;
+margin-bottom: 20px;
+}
+
+footer small {
+font-size: 10px;
+color: #829889;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+.navbar {
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.navbar nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 25px;
+}
+
+.nav-btn {
+    padding: 10px 14px;
+}
+
+.hero {
+    padding: 65px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-card {
+    width: 100%;
+}
+
+.service-grid {
+    grid-template-columns: 1fr;
+}
+
+.services {
+    padding: 65px 6%;
+}
+
+.section-heading h2 {
+    font-size: 29px;
+}
+
+.complaint-section {
+    margin: 55px 5%;
+}
+
+.complaint-section h2 {
+    font-size: 29px;
+}
+
+}
+
+@media (max-width: 380px) {
+.navbar nav {
+gap: 14px;
+}
+
+.navbar nav a {
+    font-size: 11px;
+}
+
+.hero-buttons {
+    flex-direction: column;
+}
+
+.hero-buttons a {
+    text-align: center;
+}
+
+}
